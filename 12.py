@@ -1,0 +1,100 @@
+
+class node :
+    def __init__(self , d):
+        self.Data = data
+        self.next = None
+
+
+
+
+class linked_list :
+    def __init__(self):
+        self.head = None
+    def insert_frist(self , x):
+        if self.head == None:
+            self.head = node(x)
+        else:
+            a = node(x)
+            c = self.head
+            while c.next
+                c=c.next
+                c.next=a
+            
+    def insert_frist(self,x)
+        if self.head is none:
+            self.head=node(x)
+        else:
+            a=node(x)
+            a.next=self.head
+            self.head=a
+               
+    def insert_last(self , x):
+        if self.head is None:
+            self.head = node(x)
+        else:
+            a = node(x)
+            c = self.head
+            while c.next:
+                c = c.next 
+            c.next = a
+            
+    def insert_after(self , x, y):
+        if self.head is None:
+            print("list is empty")
+        else:
+            c = self.head
+            while c:
+                if c.Data == x:
+                    a = node(y)
+                    a.next = c.next
+                    c.next = a
+                c = c.next
+            print("not found")
+
+    def insert_after(self , x, y):
+        if self.head is None:
+            print("list is empty")
+        else:
+            c = self.head
+            while c:
+                if c.Data == x:
+                    a = node(y)
+                    a.next = c.next
+                    c.next = a
+                    return
+                c = c.next
+            print("not found")    
+#اگر در متد بالا ریترن درون حلقه را برداریم انگاه متد را طوری تغییر دهید که دو اشکال فوق برطرف شود
+    def insert_after(self , x, y):
+        if self.head is None:
+            print("list is empty")
+            return
+        if self.head.Data == x:
+            self.insert_frist(y)
+            return
+        c = self.head
+        while c.next:
+                if c.next.Data == x:
+                    a = node(y)
+                    a.next = c.next
+                    c.next = a
+                    return
+                c = c.next
+                print("not found")                      
+
+    def insert_befor(self , x, y):
+        if self.head is None:
+            print("list is empty")
+            return
+        if self.head.Data == x:
+            self.insert_frist(y)
+            return
+        while c.next:
+            if c.next.Data == x:
+                a = node(y)
+                a.next = c.next
+                c.next = a
+                return
+            c = c.next
+        print("not found")
+                                                                                                                                              
